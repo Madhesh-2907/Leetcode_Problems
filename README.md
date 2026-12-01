@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0844-backspace-string-compare](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/1768-merge-strings-alternately) |
 ## Greedy
 |  |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0141-linked-list-cycle) |
 | [0147-insertion-sort-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0147-insertion-sort-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Indexed Tree
 |  |
 | ------- |
