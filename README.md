@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0141-linked-list-cycle) |
 | [0147-insertion-sort-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0147-insertion-sort-list) |
+| [0206-reverse-linked-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Indexed Tree
 |  |
@@ -300,4 +301,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
