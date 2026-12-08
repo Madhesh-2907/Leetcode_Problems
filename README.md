@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0292-nim-game) |
 | [0412-fizz-buzz](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0412-fizz-buzz) |
 | [0877-stone-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/1025-divisor-game) |
@@ -64,10 +65,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0877-stone-game) |
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/1025-divisor-game) |
 ## Zero-Sum Game
@@ -342,9 +345,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/1025-divisor-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
