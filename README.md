@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0877-stone-game) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/2119-a-number-after-a-double-reversal) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Dynamic Programming
 |  |
@@ -331,4 +332,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/0234-palindrome-linked-list) |
+## Geometry
+|  |
+| ------- |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/Madhesh-2907/Leetcode_Problems/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 <!---LeetCode Topics End-->
